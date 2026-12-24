@@ -30,19 +30,23 @@ I can cast ritual cast Speak with Animals.
 
 | Suit         | Value          | Challenge                        | Solved? | Notes                                                        |
 | ------------ | -------------- | -------------------------------- | ------- | ------------------------------------------------------------ |
-| Hermit       | Minotaur       |                                  | Y       |                                                              |
-| Lovers       |                |                                  | Y       |                                                              |
+| Major Arcana | Hermit         | Labyrinth / Minotaur             | Y       |                                                              |
+| Major Arcana | Hermit         | Labyrinth / Minotaur             | Y       | 20261202 (Second time)                                       |
 | Major Arcana | Empress        | Fairy Palace                     | Y       | Green glass door riddle                                      |
 | Major Arcana | Hierophant     | Temple of Salune                 | N       | Put something silver in fountain, can ask Salune 3 questions |
-| Major Arcana | The Lovers     |                                  |         |                                                              |
+| Major Arcana | The Hanged Man | Upside-down lake                 | Y       | Rogl went in with a roped tied                               |
+| Major Arcana | The Lovers     | Had to be friendly               | Y       | Prince and star lady                                         |
 | Major Arcana | The Hermit     |                                  |         |                                                              |
+| Major Arcana | The Star       |                                  | N       | 2026-12-02 Rogl tries to trick her                           |
 | Major Arcana | The World      | Tree Tower                       | Y       | Rogl tossed empty wine bottle, killed trees                  |
 | Intelligence | 1              | Mouse / tea pot fix              | Y       |                                                              |
-| Intelligence | 5              |                                  |         |                                                              |
+| Intelligence | 5              | Rogl stole mote from rabbits     | Y       | Mote, rabbits fighting over spec of light                    |
 | Intelligence | 10             |                                  |         |                                                              |
-| Intelligence | Knight (12)    |                                  |         |                                                              |
 | Wisdom       | 1              | Deer folk with long rest flowers | Y       |                                                              |
-| Major Arcana | The Hanged Man | Upside-down lake                 | Y       | Rogl went in with a roped tied                               |
+| Charisma     | King (13)      | Make the king laugh              | Y       | 2026-12-02 Rogl disguised as fox                             |
+| Charisma     | Knight (12)    |                                  |         |                                                              |
+| Charisma     | Knight (12)    | Talked to star witch lady        | Y       | 2026-12-02 Festival of masks                                 |
+| Charisma     | 11             |                                  |         | 2026-12-02 Foxes and locked up rabbits                       |
 
 ## 2026-09-20 Sun
 
@@ -85,7 +89,7 @@ Court Drawing
 - They grapple me, I misty step outside
 - They throw sleep powder on me, I'm not affected
 - I rabbit hop back inside
-- Both Brambleshade and I are attacked, hit the ground unconcious
+- Both Brambleshade and I are attacked, hit the ground unconscious
 - I am dead
 
 - They fireball the embassy, kill the foxes
@@ -174,4 +178,126 @@ Court Drawing
   - Memory from childhood of my brother being dragged off by a fox
   - I shed a tear and feel like I won't be able to cry ever again
 
-- Fairy queen Tatania said she will grant a wish
+- Fairy queen Titania said she will grant a wish
+
+### The Empress 20261202
+
+| Lvl | Allotment | Used | Spells Used |
+| --- | --------- | ---- | ----------- |
+| 1   | 4         |      |             |
+| 2   | 3         |      |             |
+| 3   | 3         |      |             |
+| 4   | 1         |      |             |
+
+- Rogl gives Titania magic bean
+- We try to leave, paralyzes Rogl, gives him silver acorn
+
+In nearest clearing:
+- Rogl uses mage hand to plant silver acorn, a silver tree grows with rainbow flowers
+- Rogl smells flower, it opens and fairy pops out - Tiny Tina pops out
+- Rogl eats flower - he can now only eat fairy food (honey, flowers, strawberries)
+
+Need to go to mote to recharge time machine
+
+### 5 of Intelligence 20261202
+
+- 4 rabbits fighting wisps over small glowing stone
+- Rogl grabs it
+- Fnip puts rabbits to sleep
+- We fight the wisps - they run away
+
+
+### The Star 20261202
+
+Rogl brings out lamp that dispels darkness.
+
+- Andromeda is lounging and eating fruit.
+- Rogl tries to deceive her with announcement "YOU ARE IN VIOLATION OF... RETURN TO... AT ONCE!"
+- Rogl says that Prince broke up - shows the Prince's ring as 'proof' that he's a messenger
+- She goes into a rage and kills me and Fnip
+
+- Rogl pit-pockets - finds a letter
+  - Agreement with her and foxes
+  - Foxes offering a deal - willing to follow and worship her if she helps them overthrow the fairies
+  - Time/location of meeting - King of Charisma
+
+- Rogl rewinds time
+
+### Beginning of Time Loop 3 ... 20261202
+
+- Baldus got an extra mote
+
+- I try to convince Brambleshade to not go to embassy, he gives me:
+  - Bubble wand
+    - Think Galinda from Wizard of Oz
+    - Can float to location up to a mile, does not work in the forest
+  - Documents
+    - Map of castle
+    - Map of city
+  - Was going to check in on ambassador
+
+- I meet others
+
+
+### King of Charisma 20261202
+
+- Shanties stacked, chaotic city construction
+- Lots of foxes
+- I shape shift into a badger (not fox prey)
+- Rogl is disguised as fox
+
+- Robin - leader
+  - Explains agreement with Andromeda
+
+- Ketsune - fox god
+
+- Can travel anywhere inside of Charisma
+
+### Knight of Charisma 20261202
+
+- We go during day, they are setting up for festival - we decide to go back later...
+
+### 11 of Charisma 20261202
+
+- 4 foxes, 6 rabbits locked up
+- Foxes say rabbits are spies
+- Rogl talks to foxes... gets information out
+- Rogl tries to pick lock to release rabbits, not successful on first try, successful on second
+- Fnip puts all but one fox to sleep
+
+### Knight of Charisma 20261202
+
+- We go back... Prince and Star (Andromeda) distracted with each other
+- Everyone wearing masks - you look as your best self (Rogl is a dragon)
+- Rogl talks to star expert (old lady)
+  - She mentions the augury where Fnip and Baldus start the time loop
+  - She says to go to "The Star" with Andromeda to meet her, she will solve the issue
+  - Rogl steals key, indestructible wooden spoon
+
+- Rogl forages document and gives to fox king - to say that Andromeda needs to go to Star
+
+### The Hermit 20261202
+
+- Labyrinth - Rogl holds key, it guides him to dead end... key hole appears
+- Wall swings open to Fey wild, theres a hut on giant chicken legs
+- Large golden cauldron, bookshelf with glass doors, overstuffed chair - wooden doll in chair that looks like a human person
+- Glyph on bookshelf - Fnip dispels
+- Books:
+  - Book of borrowed memories
+  - Book of names
+  - Spell book:
+    - Finger of death (7th level necromancy)
+    - Animate object
+    - Polymorph
+    - Bestow curse
+
+- Fnip takes golden cauldron
+- Baldus touched bottles, ooze
+
+- -17 acid damage (38 - 17 = 21)
+- -12 acid damage (21 - 12 = 09)
+
+- Baldus pulls me out of ooze
+
+
+
