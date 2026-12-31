@@ -17,7 +17,7 @@ FORMAT
 
 <link rel="stylesheet" href="../css/flux-bunny-text-md.css">
 
-# Daisy "Danger" Brambletail
+# Daisy "Danger" Brambletail: Harengon Druid - Circle of the Land (Forest)
 
 Two-foot-tall harengon druid, Daisy Danger, speaks bluntly, repays loyalty, and fiercely defends her home.
 
@@ -32,6 +32,7 @@ Two-foot-tall harengon druid, Daisy Danger, speaks bluntly, repays loyalty, and 
 | Spells prepared                     | WIS mod + lvl                  | 10           |
 | Spell attack / casting modifier     | WIS mod + PB                   | 6            |
 | Spell save difficulty class         | WIS mod + PB + 8               | 14           |
+| Initiative rolls                    | + DEX                          | +3           |
 
 ## Abilities
 
